@@ -1,0 +1,10 @@
+{
+    "name": "Code Injection",
+    "slug": "code-injection",
+    "version": "1.0.0",
+    "description": "Inject custom HTML, JavaScript, or CSS into the page head, after body open, or before body close — directly from the admin.",
+    "author": "Contensio",
+    "author_url": "https://contensio.com",
+    "requires_contensio": "2.0.0",
+    "provider": "Contensio\\Plugins\\CodeInjection\\CodeInjectionServiceProvider"
+}
