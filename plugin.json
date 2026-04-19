@@ -1,10 +1,18 @@
 {
-    "name": "Code Injection",
-    "slug": "code-injection",
-    "version": "1.0.0",
-    "description": "Inject custom HTML, JavaScript, or CSS into the page head, after body open, or before body close — directly from the admin.",
+    "name": "contensio/plugin-code-injection",
+    "label": "Code Injection",
+    "description": "Inject custom HTML, JavaScript, or CSS into the page head, after body open, or before body close \u00e2\u20ac\u201d directly from the admin.",
     "author": "Contensio",
     "author_url": "https://contensio.com",
-    "requires_contensio": "2.0.0",
-    "provider": "Contensio\\Plugins\\CodeInjection\\CodeInjectionServiceProvider"
+    "version": "1.0.0",
+    "provider": "Contensio\\Plugins\\CodeInjection\\CodeInjectionServiceProvider",
+    "autoload": {
+        "psr-4": {
+            "Contensio\\Plugins\\CodeInjection\\": "src/"
+        }
+    },
+    "requires": {
+        "cms": "^0.1"
+    },
+    "removable": true
 }
