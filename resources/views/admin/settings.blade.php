@@ -26,7 +26,7 @@
     <span>Code entered here is injected <strong>as-is</strong> into every public page. Only paste code from sources you trust.</span>
 </div>
 
-<form method="POST" action="{{ route('code-injection.settings.update') }}">
+<form method="POST" action="{{ route('contensio-code-injection.settings.update') }}">
 @csrf
 
 <div class="space-y-6 max-w-3xl">

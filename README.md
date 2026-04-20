@@ -1,6 +1,6 @@
 # Code Injection
 
-Inject custom HTML, JavaScript, or CSS into any public page from the admin — no theme edits needed.
+Inject custom HTML, JavaScript, or CSS into any public page from the admin - no theme edits needed.
 
 Three injection slots:
 
@@ -38,7 +38,7 @@ Hook::add('contensio/frontend/body-start', fn() => InjectionConfig::get('body_st
 Hook::add('contensio/frontend/body-end',   fn() => InjectionConfig::get('body_end'));
 ```
 
-Each callback is lazy — the database is only queried when the hook point is actually rendered. Empty slots return `''` so no whitespace is emitted.
+Each callback is lazy - the database is only queried when the hook point is actually rendered. Empty slots return `''` so no whitespace is emitted.
 
 Code is stored in the core `settings` table (`module = plugin_code_injection, setting_key = config`) as a JSON blob.
 
@@ -46,13 +46,13 @@ Code is stored in the core `settings` table (`module = plugin_code_injection, se
 
 ## Admin UI
 
-**Settings > Code Injection** — three monospace textareas, one per slot. Saved with a single POST.
+**Settings > Code Injection** - three monospace textareas, one per slot. Saved with a single POST.
 
 ---
 
 ## Security
 
-Code entered here is output **unescaped** directly into the page HTML — that is the entire point of this plugin. Only paste code from sources you trust. Access to this settings page requires admin privileges.
+Code entered here is output **unescaped** directly into the page HTML - that is the entire point of this plugin. Only paste code from sources you trust. Access to this settings page requires admin privileges.
 
 ---
 

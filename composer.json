@@ -1,6 +1,6 @@
 {
     "name": "contensio/plugin-code-injection",
-    "description": "Code injection plugin for Contensio — inject HTML/JS/CSS into head, body-start, or body-end from the admin.",
+    "description": "Code injection plugin for Contensio - inject HTML/JS/CSS into head, body-start, or body-end from the admin.",
     "type": "contensio-plugin",
     "license": "MIT",
     "require": {

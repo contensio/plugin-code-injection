@@ -11,7 +11,7 @@ class SettingsController extends Controller
     public function edit()
     {
         $config = InjectionConfig::all();
-        return view('code-injection::admin.settings', compact('config'));
+        return view('contensio-code-injection::admin.settings', compact('config'));
     }
 
     public function update(Request $request)

@@ -1,6 +1,6 @@
 @php $active = \Contensio\Plugins\CodeInjection\Support\InjectionConfig::hasAny(); @endphp
 
-<a href="{{ route('code-injection.settings') }}"
+<a href="{{ route('contensio-code-injection.settings') }}"
    class="group flex flex-col gap-3 rounded-xl border border-gray-200 bg-white p-5 hover:shadow-sm transition-all">
 
     <div class="w-10 h-10 rounded-xl bg-gray-100 flex items-center justify-center shrink-0">

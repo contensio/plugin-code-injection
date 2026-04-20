@@ -4,7 +4,7 @@
     "description": "Inject custom HTML, JavaScript, or CSS into the page head, after body open, or before body close \u00e2\u20ac\u201d directly from the admin.",
     "author": "Contensio",
     "author_url": "https://contensio.com",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "provider": "Contensio\\Plugins\\CodeInjection\\CodeInjectionServiceProvider",
     "autoload": {
         "psr-4": {

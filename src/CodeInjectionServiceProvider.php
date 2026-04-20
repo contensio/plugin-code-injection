@@ -9,15 +9,17 @@ use Illuminate\Support\ServiceProvider;
 
 class CodeInjectionServiceProvider extends ServiceProvider
 {
+    protected string $ns = 'contensio-code-injection';
+
     public function boot(): void
     {
-        $this->loadViewsFrom(__DIR__ . '/../resources/views', 'code-injection');
+        $this->loadViewsFrom(__DIR__ . '/../resources/views', $this->ns);
 
         $this->registerRoutes();
 
         // Settings hub card
         Hook::add('contensio/admin/settings-cards', function (): string {
-            return view('code-injection::partials.settings-hub-card')->render();
+            return view($this->ns . '::partials.settings-hub-card')->render();
         });
 
         // Register the three injection hooks.
